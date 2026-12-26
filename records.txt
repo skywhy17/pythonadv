@@ -1,0 +1,13 @@
+dana.k;web;success;180;WEB-501
+guest01;mobile;failed;640;MOB-601
+admin_kz;web;success;200;WEB-502
+ivan_p;mobile;success;350;MOB-602
+guest01;web;failed;500;WEB-503
+dana.k;mobile;failed;720;MOB-603
+support;web;success;95;WEB-504
+ivan_p;web;failed;410;WEB-505
+admin_kz;mobile;success;260;MOB-604
+dana.k;mobile;success;310;MOB-605
+timur_a;web;success;230;WEB-506
+guest01;mobile;failed;0;MOB-606
+support;web;success;145;WEB-507

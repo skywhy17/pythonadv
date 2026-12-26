@@ -1,0 +1,79 @@
+[
+    {
+        "name": "dana.k",
+        "category": "web",
+        "status": "success",
+        "value": 180,
+        "code": "WEB-501"
+    },
+    {
+        "name": "guest01",
+        "category": "mobile",
+        "status": "failed",
+        "value": 640,
+        "code": "MOB-601"
+    },
+    {
+        "name": "admin_kz",
+        "category": "web",
+        "status": "success",
+        "value": 200,
+        "code": "WEB-502"
+    },
+    {
+        "name": "ivan_p",
+        "category": "mobile",
+        "status": "success",
+        "value": 350,
+        "code": "MOB-602"
+    },
+    {
+        "name": "guest01",
+        "category": "web",
+        "status": "failed",
+        "value": 500,
+        "code": "WEB-503"
+    },
+    {
+        "name": "dana.k",
+        "category": "mobile",
+        "status": "failed",
+        "value": 720,
+        "code": "MOB-603"
+    },
+    {
+        "name": "support",
+        "category": "web",
+        "status": "success",
+        "value": 95,
+        "code": "WEB-504"
+    },
+    {
+        "name": "ivan_p",
+        "category": "web",
+        "status": "failed",
+        "value": 410,
+        "code": "WEB-505"
+    },
+    {
+        "name": "admin_kz",
+        "category": "mobile",
+        "status": "success",
+        "value": 260,
+        "code": "MOB-604"
+    },
+    {
+        "name": "dana.k",
+        "category": "mobile",
+        "status": "success",
+        "value": 310,
+        "code": "MOB-605"
+    },
+    {
+        "name": "timur_a",
+        "category": "mobile",
+        "status": "success",
+        "value": 285,
+        "code": "MOB-607"
+    }
+]
